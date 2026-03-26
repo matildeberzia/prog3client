@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.mail_client.controller.WriteMailController">
+   <children>
+      <TextField fx:id="title" layoutX="24.0" layoutY="31.0" prefHeight="47.0" prefWidth="149.0" text="Mail title" />
+      <TextArea fx:id="description" layoutX="24.0" layoutY="106.0" prefHeight="238.0" prefWidth="553.0" text="Mail description" />
+      <TextField fx:id="destinationAddressesField" layoutX="426.0" layoutY="51.0" text="Destination addresses" />
+      <Button layoutX="24.0" layoutY="355.0" mnemonicParsing="false" onAction="#sendMail" text="Send Mail" />
+      <Button layoutX="500.0" layoutY="355.0" mnemonicParsing="false" onAction="#deleteMail" text="Delete Mail" />
+      <Label fx:id="destinationAddressesInfo" layoutX="292.0" layoutY="23.0" text="Write the destination addresses separated by comma " />
+      <Label fx:id="destinationAddressesLabel" layoutX="211.0" layoutY="46.0" text="Destination Addresses" />
+      <Label fx:id="missingTitle" layoutX="24.0" layoutY="9.0" textFill="RED" />
+      <Label fx:id="missingDescription" layoutX="24.0" layoutY="83.0" textFill="RED" />
+      <Label fx:id="wrongAddresses" layoutX="360.0" layoutY="83.0" textFill="RED" />
+      <Label fx:id="replyTitle" layoutX="33.0" layoutY="225.0" text="ReplyTitle">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label fx:id="replyDescription" layoutX="33.0" layoutY="257.0" text="ReplyDescription" />
+      <Label fx:id="serverConnection" layoutX="10.0" layoutY="9.0" text="ON" />
+   </children>
+</AnchorPane>

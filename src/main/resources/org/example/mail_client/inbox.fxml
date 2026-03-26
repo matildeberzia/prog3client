@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.mail_client.controller.InboxController">
+   <children>
+      <ListView fx:id="inbox" layoutX="32.0" layoutY="71.0" prefHeight="259.0" prefWidth="536.0" />
+      <Label fx:id="userAddress" layoutX="46.0" layoutY="26.0" text="Nome Utente">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="502.0" layoutY="27.0" mnemonicParsing="false" onAction="#logOut" text="Log out" />
+      <Button layoutX="52.0" layoutY="346.0" mnemonicParsing="false" onAction="#writeNewMail" text="Write new Mail" />
+      <Label fx:id="newMailNotification" layoutX="379.0" layoutY="31.0" text="new Mail Arrived!" />
+      <Label fx:id="serverConnection" layoutX="14.0" layoutY="11.0" text="ON" />
+   </children>
+</AnchorPane>
